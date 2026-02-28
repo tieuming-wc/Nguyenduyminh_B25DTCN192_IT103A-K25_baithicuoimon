@@ -1,0 +1,141 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;  
+}
+body{
+    width: auto;
+    height: auto;
+    background-color: rgb(255, 255, 255);
+}
+header{
+    width: 1920px;
+    height: 156px;
+}
+.content {
+    top: 48px;
+    right: 64px;
+    bottom: 48px;
+    left: 64px;
+    gap: 80px;
+    width: 1440px;
+    height: 156px;
+    
+}
+.logo {
+    width: 60px;
+    gap: 5px;
+    height: 60px;
+    flex-flow: Horizontal;
+}
+.navheader {
+    width: 405px;
+    height: 30px;
+    opacity: 1;
+    gap: 48px;
+    grid-row: auto;
+}
+.backround {
+    width: 948px;
+    height: 1080px;
+    opacity: 1px;
+}
+.content {
+    width: 1440px;
+    height: 727px;
+    max-width: 1440px;
+    gap: 640px;
+
+    opacity: 1px;
+    padding-top: 80px;
+    padding-right: 64px;
+    padding-bottom: 80px;
+    padding-left: 64px;
+
+}
+.text-content{
+    width: 640px;
+    height: 432px;
+    max-width: 640px;
+    gap: 64px;
+    opacity: 1px;
+
+}
+.text-cta {
+    width: 640px;
+    height: 330px;
+    opacity: 1px;
+    gap: 32px;
+}
+.text {
+    width: 640px;
+    height: 232px;
+    opacity: 1px;
+    gap: 16px;
+}
+.button {
+    width: 258px;
+    height: 66px;
+    opacity: 1px;
+    padding-top: 24px;
+    padding-right: 48px;
+    padding-bottom: 24px;
+    padding-left: 48px;
+    border-radius: 24px;
+    background-color: #F1CA7E;
+}
+.text-rating {
+    width: 640px;
+    height: 38px;
+    opacity: 1px;
+    padding-right: 10px;
+    padding-left: 10px;
+    gap: 12px;
+}
+.logo-google {
+    width: 36px;
+    height: 36px;
+    opacity: 1px;
+}
+.text-stars {
+    width: 572px;
+    height: 38px;
+    opacity: 1px;
+    gap: 8px;
+}
+.highlight {
+    width: 1920px;
+    height: 197px;
+    background-color: #F1F0EE;
+}
+.footer{
+    background-color: #2D3639;
+}
+.footer-aline{
+    width: 1312px;
+    height: 48px;
+    justify-content: space-between;
+    opacity: 1px;
+
+}
+.footer1 {
+    width: 74.08000183105469px;
+    height: 48px;
+    opacity: 1px;
+    gap: 4px;
+}
+.footer2 {
+    width: 13px;
+    height: 28px;
+    opacity: 1px;
+    gap: 24px;
+}
+
+@media all and (max- width){
+body{
+    width: auto;
+    height: auto;
+}
+
+
